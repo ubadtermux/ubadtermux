@@ -25,6 +25,31 @@ I enjoy developing practical applications, solving technical problems, and conti
 | Development Tools | VS Code, Git, GitHub |
 | AI / ML | Machine Learning, Deep Learning, Computer Vision |
 
+<h3 align="left">🛠️ Technologies & Tools</h3>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/COBOL-00599C?style=for-the-badge&logo=ibm&logoColor=white" />
+  <img src="https://img.shields.io/badge/JCL-1F70C1?style=for-the-badge&logo=ibm&logoColor=white" />
+  <img src="https://img.shields.io/badge/IBM%20z%2FOS-052FAD?style=for-the-badge&logo=ibm&logoColor=white" />
+  <img src="https://img.shields.io/badge/IBM%20Db2-052FAD?style=for-the-badge&logo=ibm&logoColor=white" />
+  <img src="https://img.shields.io/badge/VSAM-00599C?style=for-the-badge&logo=ibm&logoColor=white" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PL%2FI-00599C?style=for-the-badge&logo=ibm&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Zowe-005EB8?style=for-the-badge&logo=ibm&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+</p>
+
 ## 📌 Featured Projects
 
 ### 1. COBOL File Conversion System
@@ -68,4 +93,25 @@ I enjoy developing practical applications, solving technical problems, and conti
 
 ⭐ Thanks for visiting my profile!
 
-*Always learning, building, and improving.*
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=ubadtermux&show_icons=true&theme=tokyonight&hide_border=true"
+    height="165"
+    alt="GitHub Statistics"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ubadtermux&layout=compact&theme=tokyonight&hide_border=true"
+    height="165"
+    alt="Most Used Languages"
+  />
+</p>
+
+<p align="center">
+  <i>Building projects, learning technologies, and growing every day.</i>
+</p>
+
