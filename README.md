@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="github-banner.png" width="100%" alt="Mohammad Ubad - Mainframe Developer and AI Enthusiast">
+  <img src="./pro.jpg"
+       width="100%"
+       alt="Mohammad Ubad - Mainframe Developer and AI Enthusiast">
 </p>
 
 # 👋 Hi, I'm Mohammad Ubad
