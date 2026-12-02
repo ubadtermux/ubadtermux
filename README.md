@@ -92,26 +92,25 @@ I enjoy developing practical applications, solving technical problems, and conti
 ---
 
 ⭐ Thanks for visiting my profile!
+---
 
+## 📊 GitHub Activity
+
+You can explore my coding journey, public repositories, and contributions here:
+
+- [View My GitHub Repositories](https://github.com/ubadtermux?tab=repositories)
+- [View My Contributions](https://github.com/ubadtermux?tab=overview)
+
+## 🚀 What I'm Working Towards
+
+- Building practical COBOL applications.
+- Improving IBM Z and mainframe development skills.
+- Exploring AI and machine learning applications.
+- Contributing to software development projects.
 
 ---
 
-## 📊 GitHub Statistics
-
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=ubadtermux&show_icons=true&theme=tokyonight&hide_border=true"
-    height="165"
-    alt="GitHub Statistics"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ubadtermux&layout=compact&theme=tokyonight&hide_border=true"
-    height="165"
-    alt="Most Used Languages"
-  />
-</p>
-
-<p align="center">
-  <i>Building projects, learning technologies, and growing every day.</i>
+  <b>Thanks for visiting my GitHub profile!</b>
 </p>
 
