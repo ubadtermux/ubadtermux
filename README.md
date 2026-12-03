@@ -1,9 +1,3 @@
-<p align="center">
-  <img src="./pro.jpg"
-       width="100%"
-       alt="Mohammad Ubad - Mainframe Developer and AI Enthusiast">
-</p>
-
 ### 👋 Hi, I'm Mohammad Ubad
 
 ### 💻 Computer Science Graduate | Mainframe Developer | AI Enthusiast
