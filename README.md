@@ -4,13 +4,13 @@
        alt="Mohammad Ubad - Mainframe Developer and AI Enthusiast">
 </p>
 
-# 👋 Hi, I'm Mohammad Ubad
+### 👋 Hi, I'm Mohammad Ubad
 
 ### 💻 Computer Science Graduate | Mainframe Developer | AI Enthusiast
 
-Welcome to my GitHub profile! I'm a Computer Science graduate passionate about enterprise computing, mainframe technologies, software development, and Artificial Intelligence.
+Computer Science graduate focused on **IBM Z Mainframe Development, COBOL programming, and enterprise application development**. I also have experience developing AI and machine learning projects, including computer vision applications.
 
-I enjoy developing practical applications, solving technical problems, and continuously learning emerging technologies.
+Currently strengthening my skills in COBOL, JCL, IBM z/OS, Db2, and mainframe technologies while building practical projects.
 
 ---
 
