@@ -1,6 +1,6 @@
 ### 👋 Hi, I'm Mohammad Ubad
 
-### 💻 Computer Science Graduate | Mainframe Developer | AI Enthusiast
+### 💻 Mainframe Developer (Fresher) | COBOL, IBM Z, z/OS, JCL | CSE Graduate
 
 Computer Science graduate focused on **IBM Z Mainframe Development, COBOL programming, and enterprise application development**. I also have experience developing AI and machine learning projects, including computer vision applications.
 
@@ -46,17 +46,22 @@ Currently strengthening my skills in COBOL, JCL, IBM z/OS, Db2, and mainframe te
 
 ## 📌 Featured Projects
 
-### 1. COBOL File Conversion System
+### 1. [CAO Applicant System](https://github.com/ubadtermux/CAO-Applicant-System)
+- Modular COBOL batch-processing application built with **GnuCOBOL 3.2.0** (University of Limerick CAO Points Calculator exercise).
+- Implements fixed-length sequential file validation, Leaving Certificate points & Higher Level Maths bonus (`MATHBON`), and general/special course eligibility subprograms (`GENREQ`, `SPECREQ`).
+- Uses internal `SORT` & `SEARCH`, produces 19-character `COURSE-POINTS.DAT` output, and generates **COBOL Report Writer** reports.
+
+### 2. COBOL File Conversion System
 - Developed a file-processing application using COBOL.
 - Implemented record validation, sorting, and error handling.
 - Worked with sequential file processing and structured data conversion.
 
-### 2. Aircraft Surface Crack Detection
+### 3. Aircraft Surface Crack Detection
 - Developed an AI-powered structural defect detection system.
 - Explored Vision Transformers and CNN-based architectures.
 - Applied deep learning and computer vision techniques.
 
-### 3. Heal – AI Healthcare Application
+### 4. Heal – AI Healthcare Application
 - Developed an AI-based healthcare application.
 - Implemented machine learning models for symptom-based predictions.
 - Designed features for doctor recommendations and preventive guidance.
@@ -107,4 +112,3 @@ You can explore my coding journey, public repositories, and contributions here:
 <p align="center">
   <b>Thanks for visiting my GitHub profile!</b>
 </p>
-
